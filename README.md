@@ -39,7 +39,7 @@ It is still an estimate of what the portal will count. The skill says to paste i
 
 - Python 3 for the counter
 - Web access or a browser, to fetch the call for abstracts
-- `pub-figure` for poster figures, `docx` where a society wants Word
+- `pub-figure` for poster figures, `deck-prep` for talk slides, `docx` where a society wants Word
 - Companion skills, not bundled: `lgtm`, `beep-boop-not`
 
 ## Status

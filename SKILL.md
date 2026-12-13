@@ -81,6 +81,6 @@ The accepted abstract is the spine of both a poster and a talk, and neither shou
 
 **Poster.** One claim, visible from two meters. Take the title, the conclusion as a headline finding, and the figures; move the Methods to a short block and cut the Introduction to a sentence. Check the society's dimensions and orientation before any layout work, since these vary and a poster printed to the wrong size is unusable. `pub-figure` handles the figures.
 
-**Talk.** Reverse the abstract's structure: lead with the finding, then how it was shown. Build to the society's time limit at roughly one slide per minute, with the question, the approach, two or three results slides, and the conclusion. Leave the detailed methods for questions.
+**Talk.** Reverse the abstract's structure: lead with the finding, then how it was shown. Build to the society's time limit at roughly one slide per minute, with the question, the approach, two or three results slides, and the conclusion. Leave the detailed methods for questions. Build the deck itself with `deck-prep`: its conference-talk arc (lightning-talk for flash or data-blitz sessions), the society's speaker instructions recorded as a venue profile, and the abstract's results sentences as the starting headlines.
 
 For either, say what is missing rather than inventing a result that the abstract hedged.
