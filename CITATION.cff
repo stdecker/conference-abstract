@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "conference-abstract: conference abstract preparation and compliance checking"
+abstract: "Writes a conference abstract to a society's hard limit and checks it against the society's stated requirements, then builds the poster or talk from it. Counts characters and words the way submission portals do, including the differing rules about whether the title, author list and headings count toward the limit, and surfaces the prior-publication and preliminary-data policies that disqualify abstracts before drafting begins."
+type: software
+authors:
+  - family-names: Decker
+    given-names: Stephen
+    alias: stdecker
+    orcid: "https://orcid.org/0000-0001-5867-1294"
+version: "0.1.0"
+date-released: "2026-12-12"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/stdecker/conference-abstract"
+keywords:
+  - "conference abstract"
+  - "scientific writing"
+  - "academic conferences"
+  - "poster presentation"
+  - "scholarly communication"
+  - "Claude skill"
